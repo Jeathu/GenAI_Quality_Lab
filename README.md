@@ -11,7 +11,13 @@ Le prototype comprend :
 - un **assistant textuel** (LLM local via Ollama) qui rédige un rapport à partir des résultats mesurés, vérifie chaque nombre et exige une validation humaine ;
 - une **application web Gradio** : inspection d'une image, consultation des résultats, génération et export du rapport en PDF.
 
-Le rapport technique, avec le schéma d'architecture, est [report/Rapport_GenAI_Quality_Lab_KUGATHAS_SANGARE.pdf](report/Rapport_GenAI_Quality_Lab_KUGATHAS_SANGARE.pdf).
+<img src="report/image/app.png" alt="Architecture du prototype" width="600"/>
+
+
+
+
+
+Le rapport technique, avec le schéma d'architecture, est [report/Rapport_GenAI_Quality_Lab_KUGATHAS_SANGARE.pdf](report/Rapport_GenAI_Quality_Lab_KUGATHAS_SANGARE_M2BD_Paris8.pdf).
 
 ## Démarrage rapide : tester en local sans relancer les expériences
 
