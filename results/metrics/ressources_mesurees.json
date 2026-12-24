@@ -1,0 +1,179 @@
+{
+  "hardware": {
+    "python": "3.12.16",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu": "Apple M5",
+    "ram_total_gb": 16.0,
+    "torch": "2.16.0",
+    "device": "mps",
+    "gpu": "Apple MPS (mémoire unifiée partagée avec la RAM)"
+  },
+  "steps": {
+    "tous_defauts_S0_reel": {
+      "duration_s": 219.6,
+      "peak_ram_process_gb": 0.85,
+      "gpu_mem_gb": 3.1
+    },
+    "tous_defauts_S1_reel+classique": {
+      "duration_s": 335.7,
+      "peak_ram_process_gb": 0.85,
+      "gpu_mem_gb": 3.1
+    },
+    "tous_defauts_S2_reel+diffusion": {
+      "duration_s": 353.0,
+      "peak_ram_process_gb": 0.85,
+      "gpu_mem_gb": 3.1
+    },
+    "tous_defauts_S3_reel+vae": {
+      "duration_s": 325.9,
+      "peak_ram_process_gb": 0.87,
+      "gpu_mem_gb": 3.1
+    },
+    "k2_defauts_par_type_S0_reel": {
+      "duration_s": 170.8,
+      "peak_ram_process_gb": 0.87,
+      "gpu_mem_gb": 3.1
+    },
+    "k2_defauts_par_type_S1_reel+classique": {
+      "duration_s": 190.4,
+      "peak_ram_process_gb": 0.87,
+      "gpu_mem_gb": 3.1
+    },
+    "k2_defauts_par_type_S2_reel+diffusion": {
+      "duration_s": 189.8,
+      "peak_ram_process_gb": 0.87,
+      "gpu_mem_gb": 3.1
+    },
+    "k2_defauts_par_type_S3_reel+vae": {
+      "duration_s": 185.3,
+      "peak_ram_process_gb": 0.87,
+      "gpu_mem_gb": 3.1
+    },
+    "k1_defaut_par_type_S0_reel": {
+      "duration_s": 160.4,
+      "peak_ram_process_gb": 0.87,
+      "gpu_mem_gb": 3.1
+    },
+    "k1_defaut_par_type_S1_reel+classique": {
+      "duration_s": 192.5,
+      "peak_ram_process_gb": 0.87,
+      "gpu_mem_gb": 3.1
+    },
+    "k1_defaut_par_type_S2_reel+diffusion": {
+      "duration_s": 188.2,
+      "peak_ram_process_gb": 0.87,
+      "gpu_mem_gb": 3.1
+    },
+    "k1_defaut_par_type_S3_reel+vae": {
+      "duration_s": 194.3,
+      "peak_ram_process_gb": 0.87,
+      "gpu_mem_gb": 3.1
+    },
+    "load_sd_turbo": {
+      "duration_s": 4.1,
+      "peak_ram_process_gb": 0.52,
+      "gpu_mem_gb": 3.13
+    },
+    "gen_diff_s0.3_n2_g0": {
+      "duration_s": 118.1,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 4.27
+    },
+    "gen_diff_s0.3_n4_g0": {
+      "duration_s": 129.9,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 4.27
+    },
+    "gen_diff_s0.5_n2_g0": {
+      "duration_s": 207.5,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 4.27
+    },
+    "gen_diff_s0.5_n4_g0": {
+      "duration_s": 193.7,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 4.27
+    },
+    "gen_diff_s0.75_n2_g0": {
+      "duration_s": 159.8,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 4.27
+    },
+    "gen_diff_s0.75_n4_g0": {
+      "duration_s": 219.7,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 4.27
+    },
+    "gen_diff_s0.5_n4_g1": {
+      "duration_s": 197.1,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 4.27
+    },
+    "gen_diff_s0.5_n4_g2": {
+      "duration_s": 210.4,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 4.27
+    },
+    "train_vae": {
+      "duration_s": 241.7,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 1.06
+    },
+    "gen_vae_t0.5": {
+      "duration_s": 13.5,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 1.06
+    },
+    "gen_vae_t1.0": {
+      "duration_s": 12.7,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 1.06
+    },
+    "gen_vae_t1.5": {
+      "duration_s": 12.5,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 1.06
+    },
+    "gen_diff_s0.5_n8_g0": {
+      "duration_s": 196.9,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 4.22
+    },
+    "gen_diff_s1.0_n4_g0": {
+      "duration_s": 259.4,
+      "peak_ram_process_gb": 0.55,
+      "gpu_mem_gb": 4.27
+    },
+    "param_diff_s0.5_n8_g0": {
+      "duration_s": 117.3,
+      "peak_ram_process_gb": 0.87,
+      "gpu_mem_gb": 3.1
+    },
+    "param_diff_s1.0_n4_g0": {
+      "duration_s": 120.2,
+      "peak_ram_process_gb": 0.87,
+      "gpu_mem_gb": 3.1
+    },
+    "patchcore_fit": {
+      "duration_s": 148.4,
+      "peak_ram_process_gb": 3.07,
+      "gpu_mem_gb": 1.11
+    },
+    "patchcore_predict_val": {
+      "duration_s": 2.2,
+      "peak_ram_process_gb": 3.07,
+      "gpu_mem_gb": 2.13
+    },
+    "patchcore_predict_test": {
+      "duration_s": 4.4,
+      "peak_ram_process_gb": 3.07,
+      "gpu_mem_gb": 2.13
+    },
+    "patchcore_predict_synthetic": {
+      "duration_s": 71.6,
+      "peak_ram_process_gb": 3.07,
+      "gpu_mem_gb": 2.13
+    }
+  }
+}

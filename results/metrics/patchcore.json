@@ -1,0 +1,29 @@
+{
+  "threshold": 2.0190131664276123,
+  "val": {
+    "auroc": 1.0,
+    "ap": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fpr": 0.0,
+    "threshold": 2.0190131664276123,
+    "recall_bent": 1.0,
+    "recall_color": 1.0,
+    "recall_flip": 1.0,
+    "recall_scratch": 1.0
+  },
+  "test": {
+    "auroc": 0.9992695398100804,
+    "ap": 0.9992887623618714,
+    "f1": 0.9736842105263158,
+    "precision": 0.9487179487179487,
+    "recall": 1.0,
+    "fpr": 0.05405405405405406,
+    "threshold": 2.0190131664276123,
+    "recall_bent": 1.0,
+    "recall_color": 1.0,
+    "recall_flip": 1.0,
+    "recall_scratch": 1.0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "diffusion": "diff_s0.75_n4_g0",
+  "vae": "vae_t1.5",
+  "classic": "classic",
+  "criterion": "AP moyenne de validation (3 graines, r\u00e9gime 2 d\u00e9fauts r\u00e9els/type), d\u00e9partage par log-loss",
+  "selection_regime_k": 2
+}

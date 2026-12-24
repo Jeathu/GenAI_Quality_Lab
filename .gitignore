@@ -1,0 +1,10 @@
+.venv
+data/
+projet/results/models/
+projet/results/synthetic/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+.Rhistory
+.DS_Store
